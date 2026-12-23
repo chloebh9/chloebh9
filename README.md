@@ -46,12 +46,13 @@ My research focuses on making large language models more efficient, particularly
 
 ## 💼 Experience
 
-| Period | Organization | Position |
+| Period | Organization | Role / Activity |
 |:---:|---|---|
-| 2026.10 – 2026.12 | **Synapsoft** | Industry Research Placement |
-| 2024.12 – 2025.02 | **Grepp** | AI Research Intern |
-| 2025.01 – 2025.05 | **Seoul National University Hospital** | Capstone Research Collaboration |
-| 2024.10 – 2024.12 | **Handysoft** | Industry-Academic Research Project |
+| 2026.10 – 2026.12 | **Synapsoft (사이냅소프트)** | Research Placement (우수연구자 파견) |
+| 2025.01 – 2025.05 | **Seoul National University Hospital (서울대학교병원)** | Industry-Academic Capstone Project (산학협력 캡스톤디자인) |
+| 2024.12 – 2025.02 | **Grepp (그렙)** | Internship (현장실습) |
+| 2024.10 – 2024.12 | **Handysoft (핸디소프트)** | Industry-Academic Collaboration (산학협력 프로젝트) |
+
 
 <br/>
 
