@@ -1,92 +1,158 @@
-<!-- <img src="https://capsule-render.vercel.app/api?type=모양&color=색상코드&height=높이&section=header&text=텍스트&fontSize=텍스트크기" /> -->
-<!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=c4f5f1&height=150&section=header" /> -->
-<!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=effc79&height=150&section=header" /> -->
 
+<div align="center">
 
-# Chaewon Jeong
+<img src="https://capsule-render.vercel.app/api?type=waving&color=c4f5f1&height=170&section=header&text=Chaewon%20Jeong&fontSize=42&fontColor=355c58&fontAlignY=38" width="100%" />
 
-**M.S. Student in Artificial Intelligence**  
-Data Mining Lab, Kookmin University, Seoul, South Korea
+### Hi there! I'm Chaewon 👋
 
-I am a master's student at Kookmin University, with research interests in **efficient large language models**, particularly ultra-low-bit post-training quantization, model compression, and efficient inference.
+🎓 **M.S. Student in Artificial Intelligence**  
+🏫 **Kookmin University · Data Mining Lab**
 
-[Personal Website](https://chloebh9.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=xEMYSckAAAAJ) · [ORCID](https://orcid.org/0009-0007-4829-6305) · [Blog](https://doocong22.tistory.com/)
+🌱 Interested in **LLM Quantization, Model Compression & Efficient AI**
 
----
+<br/>
 
-### Research Interests
+[![Website](https://img.shields.io/badge/Website-7BB8A4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chloebh9.github.io/)
+[![Google Scholar](https://img.shields.io/badge/Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=xEMYSckAAAAJ)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-4829-6305)
+[![Blog](https://img.shields.io/badge/Blog-FF8A65?style=for-the-badge&logo=tistory&logoColor=white)](https://doocong22.tistory.com/)
 
-- Ultra-Low-Bit LLM Post-Training Quantization (PTQ)
-- Model Compression and Efficient Inference
-- Large Language Models (LLMs)
-- Deep Learning and Machine Learning
+</div>
 
-### Publications
+<br/>
 
-**EPTQ: Fast and Accurate 2-bit Post-Training Quantization via Factored E8 Lattice**  
-*Proceedings of the ACM International Conference on Information and Knowledge Management (CIKM), 2026.*  
-Third Author · [Google Scholar](https://scholar.google.com/citations?user=xEMYSckAAAAJ)
+## 🌿 About Me
 
-**LLM 기반 경량화 기법을 적용한 전자결재 문서 생성 요약에 관한 연구**  
-*2025 한국통신학회 동계종합학술발표회.*
+Hello! I'm **Chaewon Jeong**, a master's student at Kookmin University.
 
-### Education
+My research focuses on making large language models more efficient, particularly through **ultra-low-bit post-training quantization (PTQ)** and efficient inference.
 
-**Kookmin University**  
-M.S. in Artificial Intelligence, 2026 – Present  
-Data Mining Lab
+- 🔬 **Research:** LLM Quantization, Model Compression, Efficient Inference
+- 🏫 **Affiliation:** Data Mining Lab, Kookmin University
+- 💻 **Interests:** Machine Learning, Deep Learning, LLMs
 
-**Kookmin University**  
-B.S. in Artificial Intelligence, 2026
+<br/>
 
-### Research & Professional Experience
+## 📚 Publications
 
-**Synapsoft** | Researcher, Industry Research Placement  
-*Oct 2026 – Dec 2026*
-- Conducted research on financial document analysis and AI-based error detection.
-- Developed data processing and validation pipelines using financial disclosure documents.
+| Year | Publication | Venue |
+|:---:|---|---|
+| 2026 | **EPTQ: Fast and Accurate 2-bit Post-Training Quantization via Factored E8 Lattice** | CIKM 2026 |
+| 2025 | LLM 기반 경량화 기법을 적용한 전자결재 문서 생성 요약에 관한 연구 | KICS Winter Conference |
 
-**Grepp** | AI Research Intern, Proctoring Solutions Team  
-*Dec 2024 – Feb 2025*
-- Constructed and refined datasets to improve cheating detection models for online coding assessments.
-- Developed an internal Streamlit annotation tool for grouping visually similar images and removing duplicate data.
+📖 [View my publications on Google Scholar](https://scholar.google.com/citations?user=xEMYSckAAAAJ)
 
-### Selected Projects
+<br/>
 
-**Bento — Medical Data Exploration Platform**  
-*Seoul National University Hospital Collaboration | Jan 2025 – May 2025*
+## 💼 Experience
 
-- Developed an LLM-based pipeline for automatically extracting inclusion and exclusion criteria and disease codes from research papers.
-- Implemented automated cohort extraction to streamline clinical research workflows.
-- Improved concept ID retrieval using ClickHouse and refined LLM-based information extraction.
+| Period | Organization | Position |
+|:---:|---|---|
+| 2026.10 – 2026.12 | **Synapsoft** | Industry Research Placement |
+| 2024.12 – 2025.02 | **Grepp** | AI Research Intern |
+| 2025.01 – 2025.05 | **Seoul National University Hospital** | Capstone Research Collaboration |
+| 2024.10 – 2024.12 | **Handysoft** | Industry-Academic Research Project |
 
-[GitHub Repository](https://github.com/cg10036/Bento)
+<br/>
 
-**LLM-Based Electronic Document Summarization and Generation**  
-*Handysoft Collaboration | Oct 2024 – Dec 2024*
+## 🧩 Projects
 
-- Fine-tuned Llama 3.2-3B using LoRA and prompt tuning for domain-specific document summarization.
-- Developed a retrieval-augmented generation (RAG) approach for multi-document summarization.
+<details>
+<summary><b>🏥 Bento — Medical Data Exploration Platform</b></summary>
+
+<br/>
+
+**Seoul National University Hospital Collaboration**  
+*Jan 2025 – May 2025*
+
+- Developed an LLM-based pipeline for extracting inclusion/exclusion criteria and disease codes from research papers.
+- Automated cohort extraction to streamline clinical research workflows.
+- Implemented ClickHouse-based concept ID retrieval.
+
+🏆 **Silver Prize — 2025 Capstone Design Exhibition**
+
+🔗 [GitHub Repository](https://github.com/cg10036/Bento)
+
+</details>
+
+<details>
+<summary><b>📄 LLM-Based Electronic Document Summarization</b></summary>
+
+<br/>
+
+**Handysoft Collaboration**  
+*Oct 2024 – Dec 2024*
+
+- Fine-tuned Llama 3.2-3B using LoRA and prompt tuning.
+- Developed a RAG-based multi-document summarization system.
 - Presented related research at the 2025 KICS Winter Conference.
 
-### Honors & Awards
+</details>
 
-- **Silver Prize**, 2025 Multidisciplinary Capstone Design Exhibition, Kookmin University
+<details>
+<summary><b>🔍 AI-Based Cheating Detection Data Pipeline</b></summary>
 
-### Certifications
+<br/>
 
-- **Engineer Information Processing** (정보처리기사)
-- **SQL Developer (SQLD)**
+**Grepp — AI Research Intern**  
+*Dec 2024 – Feb 2025*
 
-### Technical Skills
+- Built and refined datasets for cheating detection models.
+- Developed a Streamlit annotation tool for image grouping and duplicate removal.
 
-**Languages:** Python, SQL  
-**ML / DL:** PyTorch, Hugging Face Transformers  
-**LLM Techniques:** Post-Training Quantization, LoRA, RAG  
-**Tools:** Git, Linux, CUDA, Streamlit, VS Code
+</details>
 
----
+<br/>
 
-*Last updated: December 2026*
+## 🏆 Awards & Certifications
 
--->
+**Awards**
+- 🥈 2025 Capstone Design Exhibition — Silver Prize
+
+**Certifications**
+- 📜 Engineer Information Processing (정보처리기사)
+- 📜 SQL Developer (SQLD)
+
+<br/>
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Languages**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+
+**AI / ML**
+
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+
+**Tools**
+
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+
+</div>
+
+<br/>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chloebh9&layout=compact&langs_count=6&hide_title=true&card_width=400" alt="Top languages"/>
+
+<br/><br/>
+
+[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=chloebh9)](https://solved.ac/chloebh9/)
+
+</div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=c4f5f1&height=120&section=footer" width="100%" />
