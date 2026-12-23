@@ -2,40 +2,91 @@
 <!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=c4f5f1&height=150&section=header" /> -->
 <!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=effc79&height=150&section=header" /> -->
 
-## HI! I'm Jeong Chae Won 👋
-🌱 I’m currently learning ML & DL ->
-[My blog](https://doocong22.tistory.com/)
 
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=chloebh9)](https://solved.ac/chloebh9/)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=chloebh9&layout=compact&langs_count=6&hide_title=true&card_width=400)](https://github.com/anuraghazra/github-readme-stats)
+# Chaewon Jeong
 
-### 🛠️ Tools
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC.svg?&style=for-the-badge&logo=Visual%20Studio%20Code&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00.svg?&style=for-the-badge&logo=Google%20Colab&logoColor=white)
+**M.S. Student in Artificial Intelligence**  
+Data Mining Lab, Kookmin University, Seoul, South Korea
 
-### 🪄 Skills
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=white)
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=PyTorch&logoColor=white">
-<!-- ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) -->
-<!-- ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)  -->
+I am a master's student at Kookmin University, with research interests in **efficient large language models**, particularly ultra-low-bit post-training quantization, model compression, and efficient inference.
 
-<!-- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=effc79&height=150&section=footer" />
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
--->
-<!--
-**chloebh9/chloebh9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Personal Website](https://chloebh9.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=xEMYSckAAAAJ) · [ORCID](https://orcid.org/0009-0007-4829-6305) · [Blog](https://doocong22.tistory.com/)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### Research Interests
+
+- Ultra-Low-Bit LLM Post-Training Quantization (PTQ)
+- Model Compression and Efficient Inference
+- Large Language Models (LLMs)
+- Deep Learning and Machine Learning
+
+### Publications
+
+**EPTQ: Fast and Accurate 2-bit Post-Training Quantization via Factored E8 Lattice**  
+*Proceedings of the ACM International Conference on Information and Knowledge Management (CIKM), 2026.*  
+Third Author · [Google Scholar](https://scholar.google.com/citations?user=xEMYSckAAAAJ)
+
+**LLM 기반 경량화 기법을 적용한 전자결재 문서 생성 요약에 관한 연구**  
+*2025 한국통신학회 동계종합학술발표회.*
+
+### Education
+
+**Kookmin University**  
+M.S. in Artificial Intelligence, 2026 – Present  
+Data Mining Lab
+
+**Kookmin University**  
+B.S. in Artificial Intelligence, 2026
+
+### Research & Professional Experience
+
+**Synapsoft** | Researcher, Industry Research Placement  
+*Oct 2026 – Dec 2026*
+- Conducted research on financial document analysis and AI-based error detection.
+- Developed data processing and validation pipelines using financial disclosure documents.
+
+**Grepp** | AI Research Intern, Proctoring Solutions Team  
+*Dec 2024 – Feb 2025*
+- Constructed and refined datasets to improve cheating detection models for online coding assessments.
+- Developed an internal Streamlit annotation tool for grouping visually similar images and removing duplicate data.
+
+### Selected Projects
+
+**Bento — Medical Data Exploration Platform**  
+*Seoul National University Hospital Collaboration | Jan 2025 – May 2025*
+
+- Developed an LLM-based pipeline for automatically extracting inclusion and exclusion criteria and disease codes from research papers.
+- Implemented automated cohort extraction to streamline clinical research workflows.
+- Improved concept ID retrieval using ClickHouse and refined LLM-based information extraction.
+
+[GitHub Repository](https://github.com/cg10036/Bento)
+
+**LLM-Based Electronic Document Summarization and Generation**  
+*Handysoft Collaboration | Oct 2024 – Dec 2024*
+
+- Fine-tuned Llama 3.2-3B using LoRA and prompt tuning for domain-specific document summarization.
+- Developed a retrieval-augmented generation (RAG) approach for multi-document summarization.
+- Presented related research at the 2025 KICS Winter Conference.
+
+### Honors & Awards
+
+- **Silver Prize**, 2025 Multidisciplinary Capstone Design Exhibition, Kookmin University
+
+### Certifications
+
+- **Engineer Information Processing** (정보처리기사)
+- **SQL Developer (SQLD)**
+
+### Technical Skills
+
+**Languages:** Python, SQL  
+**ML / DL:** PyTorch, Hugging Face Transformers  
+**LLM Techniques:** Post-Training Quantization, LoRA, RAG  
+**Tools:** Git, Linux, CUDA, Streamlit, VS Code
+
+---
+
+*Last updated: December 2026*
+
 -->
